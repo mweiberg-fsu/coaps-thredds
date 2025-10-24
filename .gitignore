@@ -1,0 +1,5 @@
+*.nc
+__pycache__/
+logs/
+input/
+output/
